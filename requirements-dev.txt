@@ -1,0 +1,4 @@
+# Solo para correr las pruebas automáticas (no se necesitan en el servidor)
+-r requirements.txt
+pytest==9.1.1
+moto==5.2.6
