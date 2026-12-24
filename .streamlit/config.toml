@@ -1,0 +1,22 @@
+[server]
+# Fotos de soportes y archivos de facturación: máximo 25 MB (vision_ocr también lo valida)
+maxUploadSize = 25
+enableXsrfProtection = true
+
+[client]
+# En producción no se muestran trazas internas al usuario (solo en la consola del servidor)
+showErrorDetails = "type"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Tema base claro. El modo oscuro es por persona (botón en Mi perfil) y lo aplica la propia app con sus colores.
+base = "light"
+primaryColor = "#0B1D33"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F8FC"
+textColor = "#14243A"
+borderColor = "#DCE4EE"
+font = "sans-serif"
